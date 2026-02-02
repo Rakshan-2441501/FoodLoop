@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "284922345901",
+    "firebase_url": "https://food-loop-58719-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "food-loop-58719",
+    "storage_bucket": "food-loop-58719.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:284922345901:android:019c7765a58ee6f3f48924",
+        "android_client_info": {
+          "package_name": "com.foodloop.rakshan.live"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "284922345901-t8it57gak3p86ci00tkbd5fdgnilib5n.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAdtgrGOYnVPmp6n4y32cjfhh7fbCPeSqk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "284922345901-t8it57gak3p86ci00tkbd5fdgnilib5n.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "284922345901-103glfedal2j6dfurvh8canl075hae7p.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.foodloop.rakshan.live"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
