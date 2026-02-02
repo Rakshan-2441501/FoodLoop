@@ -55,6 +55,7 @@ class MockData {
   static User currentUser = User(
     id: 'u1',
     name: 'Rakshan',
+    email: 'test@email.com',
     role: UserRole.buyer, // Default for demo
     latitude: 12.9716, // Bangalore coordinates for demo
     longitude: 77.5946,

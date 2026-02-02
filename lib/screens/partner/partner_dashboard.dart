@@ -22,7 +22,7 @@ class PartnerDashboard extends StatelessWidget {
             icon: const Icon(Icons.person_outline),
             onPressed: () {
                // Quick toggle for demo
-               Provider.of<AppProvider>(context, listen: false).switchRole();
+               // Provider.of<AppProvider>(context, listen: false).switchRole();
             },
           )
         ],

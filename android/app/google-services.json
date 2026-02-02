@@ -10,7 +10,7 @@
       "client_info": {
         "mobilesdk_app_id": "1:284922345901:android:90044d353cca8027f48924",
         "android_client_info": {
-          "package_name": "com.foodloop.app"
+          "package_name": "com.foodloop.rakshan.live"
         }
       },
       "oauth_client": [
@@ -35,7 +35,7 @@
               "client_id": "284922345901-d2hr0pmsod37iem21kiig2s2648bn3ll.apps.googleusercontent.com",
               "client_type": 2,
               "ios_info": {
-                "bundle_id": "com.foodloop.app"
+                "bundle_id": "com.foodloop.rakshan.live"
               }
             }
           ]
